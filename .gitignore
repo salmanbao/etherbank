@@ -1,4 +1,5 @@
 build/
 test/
 migrations/
-.vscode/
+config.bat
+node_modules
